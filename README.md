@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Tanaya 👋
 
-<!--
-**TanayaPathak/TanayaPathak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI engineer in Pune, India. I build LLM agents that are safe to trust with real data.
 
-Here are some ideas to get you started:
+- 🤖 Building production LLM agents in Python: tool calling, RAG and multi-step workflows
+- 🔐 Focus: **agent security**. Permission-aware guardrails so an agent only fetches what the user is allowed to see
+- 🧪 Evaluation first: I test agents with large regression suites before anything ships
+- 📚 Currently learning: agent security research (prompt injection, MCP), deep learning, and DSA
+- 🎓 B.E. Computer Science, Honours in Data Science (SPPU, 2025)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech:** Python · FastAPI · LangChain / LangGraph · Azure OpenAI · RAG · vector search · SQL · Git
+
+📫 [LinkedIn](https://www.linkedin.com/in/tanaya-pathak24/) · tanayapathak24@gmail.com
